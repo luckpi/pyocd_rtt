@@ -1,0 +1,18 @@
+{
+    "probe": {
+        "unique_id": null,
+        "target_override": null,
+        "frequency": 4000000
+    },
+    "rtt": {
+        "channel_index": 0,
+        "rtt_address": "0x20000000",
+        "rtt_search_size": "0x8000",
+        "poll_interval_ms": 1
+    },
+    "udp": {
+        "host": "127.0.0.1",
+        "local_port": 9998,
+        "target_port": 9999
+    }
+}
